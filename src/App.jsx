@@ -117,6 +117,23 @@ const Portfolio = () => {
 
   const projects = [
     {
+  title: "SecureTrack",
+  description:
+    "SecureTrack is an AI-powered smart hostel security and access management system that integrates QR-based authentication and Face Recognition to automate gate access, verify identities, and track late-entry violations.",
+  tech: [
+    "React (Vite)",
+    "Python",
+    "FastAPI",
+    "TensorFlow",
+    "Keras-FaceNet",
+    "OpenCV",
+    "SQLite",
+  ],
+  github: "https://github.com/yo-geshwari/SecureTrack",
+  live: "https://secure-track-five.vercel.app/",
+  impact: "AI-Powered Security | Facial Recognition | Computer Vision",
+},
+    {
       title: "PennyWise",
       description:
         "PennyWise is a personal finance web app built with Angular that helps users track monthly budgets, expenses, and subscriptions with persistent local storage.",
