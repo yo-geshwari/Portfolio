@@ -342,7 +342,7 @@ const Portfolio = () => {
                 View Projects
               </button>
               <a
-                href="/resume.pdf"
+                href="/Resume_Yogeshwari_Kanwar.pdf"
                 download
                 className="px-8 py-3 bg-white text-pink-500 border-2 border-pink-400 rounded-full font-semibold hover:bg-pink-50 hover:scale-105 transition-all flex items-center gap-2"
               >
