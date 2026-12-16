@@ -204,6 +204,18 @@ const Portfolio = () => {
 
   const experience = [
     {
+  role: "AEH Summer Intern",
+  company: "Accenture",
+  period: "June 2026 – July 2026",
+  description:
+    "Completed a summer internship at Accenture, gaining exposure to corporate workflows, technology-driven solutions, and real-world project environments.",
+  achievements: [
+    "Gained hands-on experience working in a professional corporate environment",
+    "Explored enterprise technologies and automation workflows",
+    "Collaborated with team members on project-related tasks",
+  ],
+},
+    {
       role: "Frontend Development Intern",
       company: "Jastro | Tech Startup",
       period: "Summer 2025",
